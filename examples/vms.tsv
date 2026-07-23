@@ -1,0 +1,8 @@
+# Inventory that drives run-migration.sh — one VM per line.
+# Columns (whitespace-separated):
+#   VMName   source   MAC                 MemMB   vCPUs   IP
+# source must be a label defined in the SOURCES map in migrate-vm.sh.
+# MACs use the Hyper-V OUI 00:15:5d — copy the real ones from hyperv-inventory.ps1.
+web01     hosta   00:15:5d:01:02:03   2048    2       10.0.0.21
+db01      hosta   00:15:5d:01:02:04   4096    4       10.0.0.22
+mail01    hostb   00:15:5d:01:02:05   2048    2       10.0.0.23

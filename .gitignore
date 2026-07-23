@@ -1,0 +1,12 @@
+# local inventories may contain real hostnames/MACs — keep them out of git
+/vms.tsv
+/*.local.tsv
+
+# never commit images or logs
+*.qcow2
+*.vhdx
+*.log
+
+# editor / OS cruft
+.DS_Store
+*.swp
